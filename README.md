@@ -58,4 +58,4 @@ Never commit passwords, API keys, access tokens, private credentials, or persona
 
 A1 checks the queue and assigns a task. A2 researches when needed. A3 implements only approved scope. A4 verifies the result. The owner reviews the evidence and decides whether to merge or release.
 
-See [Workflow](docs/WORKFLOW.md), [Decision Log](docs/DECISIONS.md), [Task Queue](tasks/QUEUE.md), and [Task Template](templates/TASK_TEMPLATE.md).
+See [Workflow](docs/WORKFLOW.md), [Decision Log](docs/DECISIONS.md), [Task Queue](tasks/QUEUE.md), [Task Template](templates/TASK_TEMPLATE.md), and [Four-Account Onboarding](docs/ACCOUNT_ONBOARDING.md).
